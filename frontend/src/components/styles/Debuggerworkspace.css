@@ -1,0 +1,45 @@
+.debugger-workspace {
+    display: grid;
+    grid-template-columns: 3fr 3fr 4fr;
+    grid-template-rows: 4fr 1fr;
+    width: 95vw;
+    height: 79vh;
+}
+
+.editor-container {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    border: 1px solid #3e3e42;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.assembly-container {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    border: 1px solid #3e3e42;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.console-container {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+    border: 1px solid #3e3e42;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.tab-panels-container {
+    grid-column: 3 / 4;
+    grid-row: 1 / 3;
+    border: 1px solid #3e3e42;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
