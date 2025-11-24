@@ -28,7 +28,7 @@ export default function Controls() {
 
                 <div className="vertical-spacer" />
 
-                <button>
+                {/* <button>
                     <StepForward size={18} className="icon" />
                     Step
                 </button>
@@ -36,10 +36,10 @@ export default function Controls() {
                 <button>
                     <ArrowDownToLine size={18} className="icon" />
                     Next
-                </button>
+                </button> */}
 
-                <button><StepForward size={18} className="icon" /> Step Ins</button>
-                <button><ArrowDownToLine size={18} className="icon" />Next Ins</button>
+                <button><StepForward size={18} className="icon" /> Step Over</button>
+                <button><ArrowDownToLine size={18} className="icon" />Step Into</button>
                 <div className="vertical-spacer" />
                 <button><Square size={18} className="icon" /> Stop</button>
                 <button><RotateCcw size={18} className="icon" /> Restart</button>

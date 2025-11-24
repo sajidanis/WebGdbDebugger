@@ -16,6 +16,8 @@
     background: transparent;
     color: #ccc;
     cursor: pointer;
+    width: max-content;
+    flex-shrink: 0;
 }
 
 .tab-header-button.active {

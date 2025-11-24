@@ -1,5 +1,5 @@
 import Assembly from "./ui/Assembly";
-import Editor from "./ui/Editor";
+import CodeEditor from "./ui/CodeEditor";
 import Console from "./ui/Console";
 import TabPanels from "./ui/TabPanels";
 
@@ -10,7 +10,7 @@ export default function DebuggerWorkspace() {
     return (
         <div className="debugger-workspace">
             <div className="editor-container">
-                <Editor />
+                <CodeEditor />
             </div>
 
             <div className="assembly-container">

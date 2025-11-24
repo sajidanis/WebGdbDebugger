@@ -7,11 +7,39 @@
     background-color: #1e1e1e;
     color: #d4d4d4;
     font-family: 'Fira Code', monospace;
-    font-size: 14px;
-    padding: 10px;
+    font-size: 18px;
+    padding: 20px;
 }
 
 .editor {
+    width: 100%;
+    height: 100%;
+}
+
+.breakpoint-glyph {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+}
+
+.breakpoint-glyph::before {
+  content: "";
+  display: block;
+
+  /* auto-size based on the editor line-height */
+  width: 45%;
+  height: 45%;
+
+  background-color: #740a01;   /* VSCode red */
+  border-radius: 50%;
+  box-shadow: 0 0 2px rgba(0,0,0,0.5);
+}
+
+.code-editor-monaco {
     width: 100%;
     height: 100%;
 }
